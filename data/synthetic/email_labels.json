@@ -1,0 +1,182 @@
+[
+  {
+    "message_id": "EMAIL-001",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C001",
+    "order_number": "123456"
+  },
+  {
+    "message_id": "EMAIL-002",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C002",
+    "order_number": "234567"
+  },
+  {
+    "message_id": "EMAIL-003",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C003",
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-004",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C999",
+    "order_number": "123456"
+  },
+  {
+    "message_id": "EMAIL-005",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-031",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C002",
+    "order_number": "234567"
+  },
+  {
+    "message_id": "EMAIL-032",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C003",
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-033",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C904",
+    "order_number": "450001"
+  },
+  {
+    "message_id": "EMAIL-006",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C006",
+    "order_number": "450003"
+  },
+  {
+    "message_id": "EMAIL-007",
+    "intent": "delivery_status_inquiry",
+    "customer_id": null,
+    "order_number": "450004"
+  },
+  {
+    "message_id": "EMAIL-008",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C008",
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-009",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C909",
+    "order_number": "450006"
+  },
+  {
+    "message_id": "EMAIL-010",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-011",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C011",
+    "order_number": "450008"
+  },
+  {
+    "message_id": "EMAIL-012",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C012",
+    "order_number": "450009"
+  },
+  {
+    "message_id": "EMAIL-013",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C013",
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-014",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C914",
+    "order_number": "450011"
+  },
+  {
+    "message_id": "EMAIL-015",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-016",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C016",
+    "order_number": "450013"
+  },
+  {
+    "message_id": "EMAIL-017",
+    "intent": "delivery_status_inquiry",
+    "customer_id": null,
+    "order_number": "450014"
+  },
+  {
+    "message_id": "EMAIL-018",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C018",
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-019",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C919",
+    "order_number": "450016"
+  },
+  {
+    "message_id": "EMAIL-020",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-021",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C001",
+    "order_number": "123456"
+  },
+  {
+    "message_id": "EMAIL-022",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C002",
+    "order_number": "234567"
+  },
+  {
+    "message_id": "EMAIL-024",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C924",
+    "order_number": "450001"
+  },
+  {
+    "message_id": "EMAIL-025",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "EMAIL-026",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C006",
+    "order_number": "450003"
+  },
+  {
+    "message_id": "EMAIL-029",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C929",
+    "order_number": "450006"
+  },
+  {
+    "message_id": "EMAIL-030",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "message_id": "EMAIL-001",
+    "subject": "Delivery status",
+    "body": "When will order 123456 for customer C001 arrive?"
+  },
+  {
+    "message_id": "EMAIL-002",
+    "subject": "Shipment update",
+    "body": "Has order 234567 for customer C002 shipped?"
+  },
+  {
+    "message_id": "EMAIL-003",
+    "subject": "Missing order number",
+    "body": "When will my order arrive? My customer ID is C003."
+  },
+  {
+    "message_id": "EMAIL-004",
+    "subject": "Delivery inquiry",
+    "body": "Can you check order 123456 for customer C999?"
+  },
+  {
+    "message_id": "EMAIL-005",
+    "subject": "Product catalog",
+    "body": "Can you send me your latest product catalog?"
+  },
+  {
+    "message_id": "EMAIL-031",
+    "subject": "Delivery status",
+    "body": "Has order #234567 shipped? Our customer ID is C002."
+  },
+  {
+    "message_id": "EMAIL-032",
+    "subject": "Order number unavailable",
+    "body": "My customer ID is C003. Can you tell me when my shipment will arrive?"
+  },
+  {
+    "message_id": "EMAIL-033",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450001 for customer C904?"
+  },
+  {
+    "message_id": "EMAIL-006",
+    "subject": "Delivery status",
+    "body": "We need an update on shipment for order 450003. Customer ID: C006."
+  },
+  {
+    "message_id": "EMAIL-007",
+    "subject": "Missing customer number",
+    "body": "Has order 450004 shipped? I cannot find my customer ID."
+  },
+  {
+    "message_id": "EMAIL-008",
+    "subject": "Order number unavailable",
+    "body": "My customer ID is C008. Can you tell me when my shipment will arrive?"
+  },
+  {
+    "message_id": "EMAIL-009",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450006 for customer C909?"
+  },
+  {
+    "message_id": "EMAIL-010",
+    "subject": "Product or account question",
+    "body": "Can someone help me update my billing address?"
+  },
+  {
+    "message_id": "EMAIL-011",
+    "subject": "Delivery status",
+    "body": "Please check order 450008 for customer C011. Do you have an ETA?"
+  },
+  {
+    "message_id": "EMAIL-012",
+    "subject": "Delivery status",
+    "body": "We need an update on shipment for order 450009. Customer ID: C012."
+  },
+  {
+    "message_id": "EMAIL-013",
+    "subject": "Order number unavailable",
+    "body": "My customer ID is C013. Can you tell me when my shipment will arrive?"
+  },
+  {
+    "message_id": "EMAIL-014",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450011 for customer C914?"
+  },
+  {
+    "message_id": "EMAIL-015",
+    "subject": "Product or account question",
+    "body": "Where can I download the warranty form?"
+  },
+  {
+    "message_id": "EMAIL-016",
+    "subject": "Delivery status",
+    "body": "Order 450013 is still outstanding. Do you have a delivery update for C016?"
+  },
+  {
+    "message_id": "EMAIL-017",
+    "subject": "Missing customer number",
+    "body": "Has order 450014 shipped? I cannot find my customer ID."
+  },
+  {
+    "message_id": "EMAIL-018",
+    "subject": "Order number unavailable",
+    "body": "My customer ID is C018. Can you tell me when my shipment will arrive?"
+  },
+  {
+    "message_id": "EMAIL-019",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450016 for customer C919?"
+  },
+  {
+    "message_id": "EMAIL-020",
+    "subject": "Product or account question",
+    "body": "Do you offer volume discounts for workshops?"
+  },
+  {
+    "message_id": "EMAIL-021",
+    "subject": "Delivery status",
+    "body": "Could you confirm the current delivery status for order 123456? Customer ID: C001."
+  },
+  {
+    "message_id": "EMAIL-022",
+    "subject": "Delivery status",
+    "body": "Order 234567 is still outstanding. Do you have a delivery update for C002?"
+  },
+  {
+    "message_id": "EMAIL-024",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450001 for customer C924?"
+  },
+  {
+    "message_id": "EMAIL-025",
+    "subject": "Product or account question",
+    "body": "How do I open a trade account?"
+  },
+  {
+    "message_id": "EMAIL-026",
+    "subject": "Delivery status",
+    "body": "Has order #450003 shipped? Our customer ID is C006."
+  },
+  {
+    "message_id": "EMAIL-029",
+    "subject": "Shipment inquiry",
+    "body": "Can you check delivery on order 450006 for customer C929?"
+  },
+  {
+    "message_id": "EMAIL-030",
+    "subject": "Product or account question",
+    "body": "Can I get the installation guide for this product?"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "message_id": "HOLDOUT-001",
+    "subject": "Delivery status",
+    "body": "Our receiving team is planning ahead. Where is order 450009 for account C012?"
+  },
+  {
+    "message_id": "HOLDOUT-002",
+    "subject": "Delivery status",
+    "body": "Could you tell us whether order 450010 is due this week? The customer ID is C013."
+  },
+  {
+    "message_id": "HOLDOUT-003",
+    "subject": "Order number unavailable",
+    "body": "Has the parcel left your warehouse? Account C014 does not have the order reference."
+  },
+  {
+    "message_id": "HOLDOUT-004",
+    "subject": "Shipment inquiry",
+    "body": "Please trace order 450012 under our account C915."
+  },
+  {
+    "message_id": "HOLDOUT-005",
+    "subject": "Product or account question",
+    "body": "Who handles returns for defective parts?"
+  },
+  {
+    "message_id": "HOLDOUT-006",
+    "subject": "Delivery status",
+    "body": "We have not seen the parcel yet. Can you trace order #450014 for C017?"
+  },
+  {
+    "message_id": "HOLDOUT-007",
+    "subject": "Missing customer number",
+    "body": "Has order 450015 shipped? I cannot find my customer ID."
+  },
+  {
+    "message_id": "HOLDOUT-008",
+    "subject": "Order number unavailable",
+    "body": "Has the parcel left your warehouse? Account C019 does not have the order reference."
+  },
+  {
+    "message_id": "HOLDOUT-009",
+    "subject": "Shipment inquiry",
+    "body": "Please trace order 450017 under our account C920."
+  },
+  {
+    "message_id": "HOLDOUT-010",
+    "subject": "Product or account question",
+    "body": "Can I get a copy of our invoice?"
+  }
+]

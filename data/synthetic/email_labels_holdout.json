@@ -1,0 +1,62 @@
+[
+  {
+    "message_id": "HOLDOUT-001",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C012",
+    "order_number": "450009"
+  },
+  {
+    "message_id": "HOLDOUT-002",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C013",
+    "order_number": "450010"
+  },
+  {
+    "message_id": "HOLDOUT-003",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C014",
+    "order_number": null
+  },
+  {
+    "message_id": "HOLDOUT-004",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C915",
+    "order_number": "450012"
+  },
+  {
+    "message_id": "HOLDOUT-005",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  },
+  {
+    "message_id": "HOLDOUT-006",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C017",
+    "order_number": "450014"
+  },
+  {
+    "message_id": "HOLDOUT-007",
+    "intent": "delivery_status_inquiry",
+    "customer_id": null,
+    "order_number": "450015"
+  },
+  {
+    "message_id": "HOLDOUT-008",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C019",
+    "order_number": null
+  },
+  {
+    "message_id": "HOLDOUT-009",
+    "intent": "delivery_status_inquiry",
+    "customer_id": "C920",
+    "order_number": "450017"
+  },
+  {
+    "message_id": "HOLDOUT-010",
+    "intent": "other",
+    "customer_id": null,
+    "order_number": null
+  }
+]
